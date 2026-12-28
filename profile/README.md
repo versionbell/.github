@@ -36,4 +36,4 @@ What each one sends, and what it never does, is written on its page and in [the 
 
 ---
 
-VersionBell is a [Dynevia](https://dynevia.com/en/) product. Dynamic Solutions S.r.l., the name on the licences, is the company that runs it ([imprint](https://versionbell.com/imprint)). If you find a security problem, please [write to us](https://versionbell.com/security#disclosure).
+VersionBell is a [Dynevia](https://dynevia.com/en/) product. Dynamic Solutions S.r.l., the name on the licences, is the company that runs it ([imprint](https://versionbell.com/imprint)). If you find a security problem, please [write to us](https://versionbell.com/security#disclosure). VersionBell is also on [LinkedIn](https://www.linkedin.com/company/versionbell).
