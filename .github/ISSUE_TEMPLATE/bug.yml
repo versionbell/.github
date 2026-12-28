@@ -1,0 +1,28 @@
+name: Something is not right
+description: A program does something it should not, or stops.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please leave out the names of servers, people and customers, and never paste a key (`vb_...`). If it is a security problem, [write to us](https://versionbell.com/security#disclosure) and do not open an issue.
+  - type: textarea
+    id: happened
+    attributes:
+      label: What happened?
+      description: The command you ran, and what it printed.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+  - type: input
+    id: version
+    attributes:
+      label: Which version of the program?
+      placeholder: "1.6"
+  - type: input
+    id: where
+    attributes:
+      label: Where does it run?
+      placeholder: Debian 13 with Python 3.13, or Windows 11, or GitHub Actions

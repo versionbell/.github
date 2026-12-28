@@ -1,0 +1,14 @@
+name: Something is missing
+description: Software that is not recognized, or an idea.
+body:
+  - type: textarea
+    id: missing
+    attributes:
+      label: What is missing?
+      description: "For software: its name, its website, and where it says its version (a file, a package, a label of the container image)."
+    validations:
+      required: true
+  - type: textarea
+    id: use
+    attributes:
+      label: What would you do with it?

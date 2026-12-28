@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: A security problem
+    url: https://versionbell.com/security#disclosure
+    about: Please write to us, and do not open an issue.
+  - name: Your account, an invoice or an alert
+    url: https://versionbell.com/contact
+    about: For everything about VersionBell itself.
