@@ -4,7 +4,7 @@
 
 **[Check something now](https://versionbell.com/check)**, without an account · [Open an account](https://versionbell.com/sign-up) · [Read the guide](https://versionbell.com/guide)
 
-VersionBell is free for one system, with one email a week, and one at once when something is urgent. [Plans for more](https://versionbell.com/pricing) start at €9 a month, VAT excluded.
+VersionBell is free for 3 systems, with one email a week, and one at once when something is urgent. [Plans for more](https://versionbell.com/pricing) start at €9 a month, VAT excluded.
 
 <p>
   <picture>
